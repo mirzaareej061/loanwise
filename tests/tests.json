@@ -1,0 +1,7 @@
+[
+  {"name":"Calculate and compare sample loan offers","covers":["sample data loading","principal amount input","effective annual rate","monthly annuity payment","total repayment and interest","lowest-cost and lowest-installment identification","comparison table"]},
+  {"name":"Validate inputs and zero-interest loans","covers":["required lender name","rate and term validation","zero-interest payment","add/remove offers","reset inputs"]},
+  {"name":"Inspect and export amortization schedule","covers":["monthly interest","principal portion","opening and closing balance","final zero balance","CSV export"]},
+  {"name":"Review charts and financial learning section","covers":["total repayment chart","monthly installment chart","principal versus interest chart","remaining balance chart","financial formulas","assumptions and disclaimer"]},
+  {"name":"Use the app on mobile and print report","covers":["responsive layout","mobile form interaction","results visibility","print-friendly report"]}
+]
